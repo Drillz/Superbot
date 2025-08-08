@@ -1,0 +1,23 @@
+{
+  "telegram_bot_token": "7825529621:AAHL7nhE5qr4pHpHuEgw0kwriIZLVndy50I",
+  "api_key": "",
+  "api_secret": "",
+  "symbol": "ETH/USDT",
+  "risk_per_trade": 0.01,
+  "take_profit_rr": 3.0,
+  "higher_timeframes": [
+    "4h",
+    "1d"
+  ],
+  "lower_timeframes": [
+    "15m",
+    "1h"
+  ],
+  "primary_lower_timeframe": "15m",
+  "loop_interval": 900,
+  "backtest_settings": {
+    "symbol": "SOL/USDT",
+    "timeframe": "4h",
+    "start_date": "2023-01-01T00:00:00Z"
+  }
+}
